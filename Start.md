@@ -56,5 +56,3 @@ sudo apt install cxxtest
 ```
 
 Terminal usually makes life simple.
-
-# Where do we go from here?
