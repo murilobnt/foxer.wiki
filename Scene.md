@@ -1,6 +1,6 @@
 **Scenes** are an abstraction that helps you on coding your application. 
 You only need to implement its methods, pass it to 
-**game.game_start(Scene* first_scene)** and it's all good.
+*game.game_start(Scene\* first_scene)* and it's all good.
 
 # What?
 
