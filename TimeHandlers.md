@@ -54,7 +54,7 @@ You will add a TimeHandler in a scene.
    * Put a TimeHandler as a member of it.
    * Instance it at *start()*, giving the update rate (sf::Time) through constructor.
    * Add the instance to the vector time_handlers (protected member of Scene), in *start()*.
-   * Check if the method *time_to_update()* of your TimeHandler returns true.
+   * Check, in *update()* if the method *time_to_update()* of your TimeHandler returns true.
    * Do something when it's time to update something.
 
 ## Code example
