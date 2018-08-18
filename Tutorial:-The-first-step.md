@@ -1,5 +1,3 @@
-# Tutorial - The first step
-
 So, here we are. This is the first tutorial about the project itself.
 Finally, huh?
 
