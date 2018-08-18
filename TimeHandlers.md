@@ -147,11 +147,7 @@ application and the state after some pairs of seconds, respectively.
 
 <p align="center">
 <img src="https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/time/ss1.png" width=40%>
-Result state 1
-</img>
 <img src="https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/time/ss2.png" width=40%>
-Result state 2
-</img>
 </p>
 
 Yay! We did it.
