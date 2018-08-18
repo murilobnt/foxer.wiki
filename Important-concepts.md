@@ -1,6 +1,4 @@
-# Tutorial - Important concepts
-
-Oh, hello, fellow owl. In this tutorial, we will look to some
+Oh, hello, fellow owl. In this page, we will look to some
 core concepts about this project.
 
 Here are the concepts we will be exploring here.
