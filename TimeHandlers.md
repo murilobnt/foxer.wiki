@@ -1,22 +1,13 @@
-> Note: This page will be using the SFML example application
-to show the functionality of TimeHandler.
+Fear not! TimeHandlers are here to make our lives
+easier when we try to handle time.
 
-So, here is something we want to do. Suppose we now want
-to make our big green circle to move some space to it's
-right, **but only every two seconds**. How much work will
-we have to do that?
+This is the content of this page.
 
-Spoiler: Fear not! TimeHandlers are here to make our lives
-easier :D.
+   * What and why?
+   * How?
+   * Code example
 
-This is the content of this tutorial.
-
-   * TimeHandlers: What and why?
-   * Adding TimeHandlers.
-   * Let's do it!
-   * The result.
-
-## TimeHandlers: What and why?
+## What and why?
 
 ### What
 
@@ -55,33 +46,25 @@ can happen:
    * Code replication. Different time handling segments are, pretty much,
    handled with the same code structure.
 
-## Adding TimeHandlers
+## How?
 
-Every **Scene** has a vector of time handlers. The time handlers in this
-vector are, by the *reset_time_handlers(ClockHandler &clock_handler)* method,
-already reseted by it. Knowing that, we have two options. Regardless of the
-option, we create a **TimeHandler** as a member function. Then:
+You will add a TimeHandler in a scene.
 
-   1. we only add a reference to our **TimeHandler** to the *time_handlers*
-   vector, in the *start()* method of the scene and that's all.
-   2. we implement *reset_time_handlers(ClockHandler &clock_handler)*, calling
-   the method *clock_handler.restart_time_handler(<time_handler>)* for every
-   time handler.
+   * Include from *gs2d_engine/concrete/time_handler.hpp*.
+   * Put a TimeHandler as a member of it.
+   * Instance it at *start()*, giving the update rate (sf::Time) through constructor.
+   * Add the instance to the vector time_handlers (protected member of Scene), in *start()*.
+   * Check if the method *time_to_update()* of your TimeHandler returns true.
+   * Do something when it's time to update something.
 
-I prefer the first option, hehe.
+## Code example
 
-## Let's do it!
+In this example, I make the big green circle of SFML's example move right
+in every 2 seconds.
 
-Enough talk. Remember **MyScene**? Let's go back to it.
+### Code
 
-Here's what we're going to do. Let's:
-
-   * add a TimeHandler of **2 seconds** of update rate.
-   * move the circle when 2 seconds have passed by.
-
-Simple, right? This is how your **my_scene.hpp** and **my_scene.cpp** gotta be.
-
-### my_scene.hpp
+#### my_scene.hpp
 
 ```
 #ifndef MY_SCENE_HPP
@@ -97,7 +80,7 @@ class MyScene : public Scene {
 private:
     sf::CircleShape circle;
 
-    TimeHandler circle_movement_th; // only this + include line were added
+    TimeHandler circle_movement_th;
 
 public:
     void start();
@@ -111,7 +94,7 @@ public:
 #endif
 ```
 
-### my_scene.cpp
+#### my_scene.cpp
 
 ```
 #include "my_scene.hpp"
@@ -127,7 +110,7 @@ void MyScene::start(){
 void MyScene::update(){
     // check if it's time to move
     if(circle_movement_th.time_to_update())
-        circle.move(sf::Vector2f(5, 0)); // move
+        circle.move(sf::Vector2f(5, 0)); // move the circle right
 }
 
 void MyScene::handle_event(sf::Event event, sf::RenderWindow& screen){
@@ -139,9 +122,8 @@ void MyScene::draw_entities(sf::RenderWindow& screen){
 }
 ```
 
-## The result
+### Result
 
-Compile your project (*make* in *your_project*). The result might go like this.
 The following screenshots shows the initial (< 2 seconds runtime) state of the
 application and the state after some pairs of seconds, respectively.
 
@@ -149,5 +131,3 @@ application and the state after some pairs of seconds, respectively.
 <img src="https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/time/ss1.png" width=40%>
 <img src="https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/time/ss2.png" width=40%>
 </p>
-
-Yay! We did it.
