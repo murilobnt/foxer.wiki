@@ -1,6 +1,4 @@
-# Tutorial - Where the heck do I start?
-
-Alright, here we are: You casually looked through the project and
+Here we are: You casually looked through the project and
 haven't done anything with it yet. If this is your situation, fear not!
 We'll go through this, step by step.
 
