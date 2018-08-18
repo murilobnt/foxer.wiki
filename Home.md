@@ -4,7 +4,7 @@ Yes, I haven't changed GitHub's default welcome message on wikis because I'm **l
 
 This wiki currently has the following pages:
 
-## Gaining Insight
+## Gaining insight
 
 #### [Starting point](https://github.com/murilobnt/gs2d_engine/wiki/Starting-point)
 #### [Important concepts](https://github.com/murilobnt/gs2d_engine/wiki/Important-concepts)
