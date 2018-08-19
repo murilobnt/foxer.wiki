@@ -36,3 +36,4 @@ gs2d_engine/abstract/scene.hpp
     void change_scene(Scene *next_scene);
     void reset_time_handlers(ClockHandler &clock_handler);
     void set_scene_manager(SceneManager *scene_manager);
+
