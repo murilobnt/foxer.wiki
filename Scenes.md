@@ -24,6 +24,7 @@ gs2d_engine/abstract/scene.hpp
 
 ## Methods
 
+    public:
     virtual ~Scene();
 
     virtual void start() = 0;
