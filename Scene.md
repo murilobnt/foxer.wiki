@@ -1,5 +1,3 @@
-# Scene
-
 ## Type
 
 Abstract class
