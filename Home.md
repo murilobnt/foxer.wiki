@@ -17,5 +17,6 @@ This wiki currently has the following pages:
 
 ## Documentation
 
+#### [Game](https://github.com/murilobnt/gs2d_engine/wiki/Game)
 #### [Scene](https://github.com/murilobnt/gs2d_engine/wiki/Scene)
 #### [TimeHandler](https://github.com/murilobnt/gs2d_engine/wiki/TimeHandler)
