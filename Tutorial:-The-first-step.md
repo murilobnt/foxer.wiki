@@ -49,7 +49,7 @@ So, now, let's create our main. At the root of the project, go to
 #include "gs2d_engine/concrete/game.hpp"
 
 int main(){
-   Game game(800, 600, "MyApp");
+   gs::Game game(800, 600, "MyApp");
    //game.game_start();
 }
 ```
