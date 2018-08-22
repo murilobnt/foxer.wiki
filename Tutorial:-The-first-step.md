@@ -64,4 +64,10 @@ game itself (entities, event handling, entities drawing, etc.) does, so we need
 something else to do those things. This something else is called **Scene**.
 
 That's what is missing to our main. We need a starting scene to our game.
-And that's what we'll be doing in the [next tutorial](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Coding-the-first-scene).
+And that's what we'll be doing in the next tutorial.
+
+[Home](https://github.com/murilobnt/gs2d_engine/wiki)
+
+<p align="right">
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Coding-the-first-scene">Next: Tutorial: Coding the first scene</a>
+</p>
