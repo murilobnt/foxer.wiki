@@ -38,7 +38,7 @@ make
 Some messages may show up, but if they start with "g++" or "ar", it's all fine.
 This is what it may look like.
 
-![Compiling the engine](https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/executing/ss1.png)
+![Compiling the engine](https://github.com/murilobnt/gs2d_engine/blob/master/markdown_assets/tutorial/executing/ss1.png)
 
 All cool?
 
@@ -53,7 +53,7 @@ make
 
 This is how it may go like.
 
-![Compiling the project](https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/executing/ss2.png)
+![Compiling the project](https://github.com/murilobnt/gs2d_engine/blob/master/markdown_assets/tutorial/executing/ss2.png)
 
 No errors? Neat! Now we just gotta execute it by:
 
@@ -63,7 +63,7 @@ No errors? Neat! Now we just gotta execute it by:
 
 This is the result.
 
-![Result](https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/executing/ss3.png)
+![Result](https://github.com/murilobnt/gs2d_engine/blob/master/markdown_assets/tutorial/executing/ss3.png)
 
 ... Tada!
 
