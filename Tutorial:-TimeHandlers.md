@@ -131,3 +131,5 @@ application and the state after some pairs of seconds, respectively.
 <img src="https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/time/ss1.png" width=40%>
 <img src="https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/time/ss2.png" width=40%>
 </p>
+
+[Home](https://github.com/murilobnt/gs2d_engine/wiki)
