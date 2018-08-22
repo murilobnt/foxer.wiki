@@ -43,17 +43,20 @@ This project, as shown in the main readme, has three dependencies.
 
 -   [GCC](http://gcc.gnu.org).
 -   [SFML](https://www.sfml-dev.org).
--   [CxxTest](https://cxxtest.com).
+-   [Google Test](https://github.com/google/googletest).
 
-Through terminal, you can do the following to install them:
+Through terminal, you can do the following to install GCC and SFML:
 
 ```
 sudo apt install g++
 sudo apt install libsfml-dev
-sudo apt install cxxtest
 ```
 
-Terminal usually makes life simple.
+Terminal usually makes life simple. Google Test will require some extra
+work to install, and that's what I'll be documenting next page. You
+can choose not to download Google Test, because you can still compile
+and use the library without it. But you won't be able to run the tests
+if so.
 
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
 
