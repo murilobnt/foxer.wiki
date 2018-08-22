@@ -61,7 +61,7 @@ what we'll be putting there.
 
 #include <SFML/Graphics.hpp>
 
-#include "gs2d_engine/abstract/scene.hpp"
+#include "gs2d_engine/scene.hpp"
 
 class MyScene : public gs::Scene {
 
