@@ -63,7 +63,7 @@ what we'll be putting there.
 
 #include "gs2d_engine/abstract/scene.hpp"
 
-class MyScene : public Scene {
+class MyScene : public gs::Scene {
 
 private:
    sf::CircleShape circle;
