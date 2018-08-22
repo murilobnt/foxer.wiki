@@ -14,26 +14,31 @@ gs2d_engine/abstract/scene.hpp
 
 ## Members
 
-    private:
-    SceneManager *scene_manager;
+### Protected
 
-    protected:
-    std::vector<TimeHandler*> time_handlers;
+| Member        | Type                          | Description                     |
+| ------------- | ----------------------------- | ------------------------------- |
+| time_handlers | std::vector&lt;TimeHandler\*> | The time handlers of the scene. |
+
+### Private
+
+| Member        | Type           | Description                                                                                                                                  |
+| ------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| scene_manager | SceneManager\* | The reference to the scene manager of the game. It is important for the coder can change the current scene for another one inside the scene. |
 
 ## Methods
 
-    public:
-    virtual ~Scene();
+### Public
 
-    virtual void start() = 0;
-    virtual void update() = 0;
-
-    virtual void handle_event(sf::Event event, sf::RenderWindow &screen) = 0;
-    virtual void draw_entities(sf::RenderWindow &window) = 0;
-
-    virtual void on_exit();
-
-    void change_scene(Scene *next_scene);
-    void reset_time_handlers(ClockHandler &clock_handler);
-    void set_scene_manager(SceneManager *scene_manager);
+| Method              | Parameters                                | Special keywords | Return type | Description                                                                                                                                                                                                                                  |
+| ------------------- | ----------------------------------------- | ---------------- | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ~Scene              | **None**                                  | virtual          | Destructor. | Virtual destructor. This means allocated memory with the new operator can be freed on the child scene.                                                                                                                                       |
+| start               | **None**                                  | virtual, = 0     | void        | Resources loading, like creating textures and setting sprites position. If you're not implementing the method reset_time_handlers in the child, I suggest to add every TimeHandler you may create to the vector time_handlers of this class. |
+| update              | **None**                                  | virtual, = 0     | void        | Updating phase. The method to implement this function will be called every tick. e.g. a platform game where you constantly need to check if the player have been hit by an enemy.                                                            |
+| handle_event        | sf::Event event, sf::RenderWindow &screen | virtual, = 0     | void        | The method to implement this function will tell how an received event will be handled. Using the EBControlableEntity class is recommended.                                                                                                   |
+| draw_entities       | sf::RenderWindow &window                  | virtual, = 0     | void        | Drawing phase. The method to implement this will be responsible to draw every drawable entity of the scene.                                                                                                                                  |
+| on_exit             | **None**                                  | virtual          | void        | This will define what will happen once the user have exited the scene.                                                                                                                                                                       |
+| change_scene        | Scene \*next_scene                        | **None**         | void        | This will change the current scene for another one. The new scene is passed through the parameter, and it is set into the scene manager, and used by the game.                                                                               |
+| reset_time_handlers | ClockHandler &clock_handler               | **None**         | void        | Reset all the time handlers used in the scene, in time_handlers vector so they can be sycronized to the clock of the entire application.                                                                                                     |
+| set_scene_manager   | SceneManager \*scene_manager              | **None**         | void        | Will set a new scene manager to the scene.                                                                                                                                                                                                   |
 
