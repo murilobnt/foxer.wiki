@@ -46,7 +46,7 @@ So, now, let's create our main. At the root of the project, go to
  put in there.
 
 ```
-#include "gs2d_engine/concrete/game.hpp"
+#include "gs2d_engine/core.hpp"
 
 int main(){
    gs::Game game(800, 600, "MyApp");
