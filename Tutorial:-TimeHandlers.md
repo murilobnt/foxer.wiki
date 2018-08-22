@@ -75,12 +75,12 @@ in every 2 seconds.
 #include "gs2d_engine/concrete/time_handler.hpp"
 #include "gs2d_engine/abstract/scene.hpp"
 
-class MyScene : public Scene {
+class MyScene : public gs::Scene {
 
 private:
     sf::CircleShape circle;
 
-    TimeHandler circle_movement_th;
+    gs::TimeHandler circle_movement_th;
 
 public:
     void start();
@@ -103,7 +103,7 @@ void MyScene::start(){
    circle = sf::CircleShape(100.f);
    circle.setFillColor(sf::Color::Green);
 
-   circle_movement_th = TimeHandler(sf::seconds(2)); // create an instance
+   circle_movement_th = gs::TimeHandler(sf::seconds(2)); // create an instance
    time_handlers.push_back(&circle_movement_th); // add it to the vector of scene
 }
 
