@@ -72,8 +72,7 @@ in every 2 seconds.
 
 #include <SFML/Graphics.hpp>
 
-#include "gs2d_engine/concrete/time_handler.hpp"
-#include "gs2d_engine/abstract/scene.hpp"
+#include "gs2d_engine/scene.hpp"
 
 class MyScene : public gs::Scene {
 
