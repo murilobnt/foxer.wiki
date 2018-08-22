@@ -104,4 +104,10 @@ void MyScene::draw_entities(sf::RenderWindow& screen){
 }
 ```
 
-We're done here. We'll execute it in the [next tutorial](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Executing-the-project).
+We're done here. We'll execute it in the next tutorial.
+
+[Home](https://github.com/murilobnt/gs2d_engine/wiki)
+
+<p align="right">
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Executing-the-project">Next: Tutorial: Executing the project</a>
+</p>
