@@ -75,3 +75,9 @@ This is what the Makefile I've put into *your_project* is doing:
    - It compiles your source code (under *src*) into objects.
    - It links these objects with the gs2d.a static library under *gs2d/lib* and
    create the executable.
+
+[Home](https://github.com/murilobnt/gs2d_engine/wiki)
+
+<p align="right">
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-TimeHandlers">Next: Tutorial: TimeHandlers</a>
+</p>
