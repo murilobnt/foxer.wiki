@@ -7,6 +7,7 @@ This wiki currently has the following pages:
 ## Gaining insight
 
 #### [Starting point](https://github.com/murilobnt/gs2d_engine/wiki/Starting-point)
+#### [Installing Google Test](https://github.com/murilobnt/gs2d_engine/wiki/Installing-Google-Test)
 #### [Important concepts](https://github.com/murilobnt/gs2d_engine/wiki/Important-concepts)
 
 ## Hands-on tutorial
