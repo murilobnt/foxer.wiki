@@ -61,5 +61,5 @@ if so.
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
 
 <p align="right">
-<a href="https://github.com/murilobnt/gs2d_engine/wiki/Important-concepts">Next: Important concepts</a>
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Installing-Google-Test">Next: Installing Google Test</a>
 </p>
