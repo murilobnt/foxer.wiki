@@ -42,3 +42,9 @@ SFML is a nice multimedia library. Here's what you need to know about it.
    * [SFML Documentation](https://www.sfml-dev.org/documentation/2.0/).
 
 Always go there if you don't know something about it.
+
+[Home](https://github.com/murilobnt/gs2d_engine/wiki)
+
+<p align="right">
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-The-first-step">Next: Tutorial: The first step</a>
+</p>
