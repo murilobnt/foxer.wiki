@@ -29,12 +29,12 @@ gs2d_engine/concrete/game.hpp
 
 ### Public
 
-| Method          | Parameters                                                                      | Return type | Description                                                                                                                                                                 |
-| --------------- | ------------------------------------------------------------------------------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Game            | int game_width, int game_height, std::string game_title, float framerate = 60.f | Constructor | Constructor. Requires the width and height of the game window and its title too.                                                                                            |
-| game_start      | Scene\* first_scene, bool vsync = true                                          | void        | Start the game. This begins the game cycle, verifying if the window is still open to do the operations. It requires the first scene to be played and the bool to use vsync. |
-| get_game_width  | **None**                                                                        | int         | Getter for the game width                                                                                                                                                   |
-| get_game_height | **None**                                                                        | int         | Getter for the game height.                                                                                                                                                 |
+| Method          | Parameters                                                                      | Special keywords | Return type | Description                                                                                                                                                                 |
+| --------------- | ------------------------------------------------------------------------------- | ---------------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Game            | int game_width, int game_height, std::string game_title, float framerate = 60.f | **None**         | Constructor | Constructor. Requires the width and height of the game window and its title too.                                                                                            |
+| game_start      | Scene\* first_scene, bool vsync = true                                          | **None**         | void        | Start the game. This begins the game cycle, verifying if the window is still open to do the operations. It requires the first scene to be played and the bool to use vsync. |
+| get_game_width  | **None**                                                                        | const            | int         | Getter for the game width                                                                                                                                                   |
+| get_game_height | **None**                                                                        | const            | int         | Getter for the game height.                                                                                                                                                 |
 
 ### Private
 
