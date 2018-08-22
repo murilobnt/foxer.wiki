@@ -11,7 +11,7 @@ This will be a shorter tutorial though.
 
 # Compiling the tests
 
-At the root of GS2D Engine project, do the following command, through terminal:
+At the root of the GS2D Engine project, do the following command, through terminal:
 
 ```
 make tests
