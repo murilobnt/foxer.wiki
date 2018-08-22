@@ -1,6 +1,6 @@
 <h1 align="center"> Welcome to the gs2d_engine wiki! </h1>
 
-<p align="center"> This is the wiki for the **GS2D Engine**. Have fun! ^-^ </p>
+<p align="center"> This is the wiki for the <b>GS2D Engine</b>. Have fun! ^-^ </p>
 
 # Gaining insight
 
