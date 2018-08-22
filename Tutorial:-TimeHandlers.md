@@ -128,8 +128,8 @@ The following screenshots shows the initial (< 2 seconds runtime) state of the
 application and the state after some pairs of seconds, respectively.
 
 <p align="center">
-<img src="https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/time/ss1.png" width=40%>
-<img src="https://github.com/murilobnt/gs2d_engine/blob/master/tutorial_assets/time/ss2.png" width=40%>
+<img src="https://github.com/murilobnt/gs2d_engine/blob/master/markdown_assets/tutorial/time/ss1.png" width=40%>
+<img src="https://github.com/murilobnt/gs2d_engine/blob/master/markdown_assets/tutorial/time/ss2.png" width=40%>
 </p>
 
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
