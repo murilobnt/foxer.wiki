@@ -17,7 +17,17 @@
 
 # Documentation
 
+## Makefile
+
 #### [Documentation: Makefile](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Makefile)
-#### [Documentation: Game](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Game)
+
+## C++ Classes
+
+### Abstract
+
 #### [Documentation: Scene](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Scene)
+
+### Concrete
+
+#### [Documentation: Game](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Game)
 #### [Documentation: TimeHandler](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-TimeHandler)
