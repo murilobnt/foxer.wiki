@@ -1,4 +1,6 @@
-## Commands of makefile at _gs2d\_engine_ (root)
+Other makefile than the one at the root of the engine, only have **make** and **make clean**, which builds the .cpp files into .o and creates an executable at the bin directory of the "subproject".
+
+## Commands of _gs2d\_engine/makefile_ (root)
 
 ### Engine
 
