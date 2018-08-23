@@ -10,7 +10,6 @@ Alright, basically, here's what we can do with a scene. We **need** to:
 
    * set it up;
    * do something in 1/FPS second;
-   * handle an event;
    * draw everything we want.
 
 In other words, your scene class need to inherit from Scene. So, these are
@@ -19,13 +18,13 @@ the methods you need to code.
    ```
    void start();
    void update();
-   void handle_event(sf::Event event, sf::RenderWindow& screen);
    void draw_entities(sf::RenderWindow& screen);
    ```
 
 There are some other things we **can**, such as:
 
    * free allocated stuff;
+   * handle an event;
    * reset some time handlers;
    * define what to do when the scene is changed;
    * change to another scene.
@@ -34,6 +33,7 @@ The last one is the icing on the cake. In other words...
 
    ```
    ~Scene();
+   void handle_event(sf::Event event, sf::RenderWindow& screen);
    void reset_time_handlers(ClockHandler& clock_handler);
    void on_exit();
    ```
@@ -71,9 +71,7 @@ private:
 public:
    void start();
    void update();
-
-   void handle_event(sf::Event event, sf::RenderWindow& screen);
-   void draw_entities(sf::RenderWindow& screen);
+   void draw_entities();
 
 };
 
@@ -95,12 +93,8 @@ void MyScene::update(){
    // we'll do nothing over here
 }
 
-void MyScene::handle_event(sf::Event event, sf::RenderWindow& screen){
-   // also nothing over here
-}
-
-void MyScene::draw_entities(sf::RenderWindow& screen){
-   screen.draw(circle);
+void MyScene::draw_entities(){
+   app_window->draw(circle);
 }
 ```
 
