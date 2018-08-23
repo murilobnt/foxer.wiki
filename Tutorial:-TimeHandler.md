@@ -84,9 +84,7 @@ private:
 public:
     void start();
     void update();
-
-    void handle_event(sf::Event event, sf::RenderWindow& screen);
-    void draw_entities(sf::RenderWindow& screen);
+    void draw_entities();
 
 };
 
@@ -110,10 +108,6 @@ void MyScene::update(){
     // check if it's time to move
     if(circle_movement_th.time_to_update())
         circle.move(sf::Vector2f(5, 0)); // move the circle right
-}
-
-void MyScene::handle_event(sf::Event event, sf::RenderWindow& screen){
-
 }
 
 void MyScene::draw_entities(sf::RenderWindow& screen){
