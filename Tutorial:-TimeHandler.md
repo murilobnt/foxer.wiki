@@ -110,8 +110,8 @@ void MyScene::update(){
         circle.move(sf::Vector2f(5, 0)); // move the circle right
 }
 
-void MyScene::draw_entities(sf::RenderWindow& screen){
-   screen.draw(circle);
+void MyScene::draw_entities(){
+   app_window->draw(circle);
 }
 ```
 
