@@ -65,5 +65,5 @@ on installing lcov.
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
 
 <p align="right">
-<a href="https://github.com/murilobnt/gs2d_engine/wiki/Installing-Google-Test">Next: Installing Google Test</a>
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Installing-Google-Test">Next: Insight: Installing Google Test</a>
 </p>

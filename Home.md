@@ -4,9 +4,9 @@
 
 # Gaining insight
 
-#### [Starting point](https://github.com/murilobnt/gs2d_engine/wiki/Starting-point)
-#### [Installing Google Test](https://github.com/murilobnt/gs2d_engine/wiki/Installing-Google-Test)
-#### [Important concepts](https://github.com/murilobnt/gs2d_engine/wiki/Important-concepts)
+#### [Insight: Starting point](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Starting-point)
+#### [Insight: Installing Google Test](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Installing-Google-Test)
+#### [Insight: Important concepts](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Important-concepts)
 
 # Hands-on tutorial
 
@@ -17,7 +17,7 @@
 
 # Documentation
 
-#### [Makefile](https://github.com/murilobnt/gs2d_engine/wiki/Makefile)
-#### [Game](https://github.com/murilobnt/gs2d_engine/wiki/Game)
-#### [Scene](https://github.com/murilobnt/gs2d_engine/wiki/Scene)
-#### [TimeHandler](https://github.com/murilobnt/gs2d_engine/wiki/TimeHandler)
+#### [Documentation: Makefile](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Makefile)
+#### [Documentation: Game](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Game)
+#### [Documentation: Scene](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Scene)
+#### [Documentation: TimeHandler](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-TimeHandler)

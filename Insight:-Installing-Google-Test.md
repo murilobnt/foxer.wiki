@@ -22,5 +22,5 @@ If everything goes well, the tests executable must be at *gs2d/test/bin*.
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
 
 <p align="right">
-<a href="https://github.com/murilobnt/gs2d_engine/wiki/Important-concepts">Next: Important concepts</a>
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Important-concepts">Next: Insight: Important concepts</a>
 </p>
