@@ -13,6 +13,7 @@
 #### [Tutorial: The first step](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-The-first-step)
 #### [Tutorial: Coding the first scene](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Coding-the-first-scene)
 #### [Tutorial: Executing the project](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Executing-the-project)
+#### [Tutorial: TimeHandler](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-TimeHandler)
 
 # Documentation
 
