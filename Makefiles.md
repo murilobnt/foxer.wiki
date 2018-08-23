@@ -1,4 +1,4 @@
-## Commands of makefile at _gs2d_engine_ (root)
+## Commands of makefile at _gs2d\_engine_ (root)
 
 ### Engine
 
@@ -37,3 +37,4 @@
 | Command              | Description                                                                                                   |
 | -------------------- | ------------------------------------------------------------------------------------------------------------- |
 | **clean everything** | Same result as running **make clean**, **make cleancoverage**, **make cleantests** and **make cleancreport**. |
+
