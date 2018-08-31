@@ -18,7 +18,7 @@ the methods you need to code.
    ```
    void start();
    void update();
-   void draw_entities(sf::RenderWindow& screen);
+   void draw_entities();
    ```
 
 There are some other things we **can**, such as:
@@ -33,7 +33,7 @@ The last one is the icing on the cake. In other words...
 
    ```
    ~Scene();
-   void handle_event(sf::Event event, sf::RenderWindow& screen);
+   void handle_event(sf::Event &event);
    void reset_time_handlers(ClockHandler& clock_handler);
    void on_exit();
    ```
