@@ -103,5 +103,5 @@ We're done here. We'll execute it in the next tutorial.
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
 
 <p align="right">
-<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Executing-the-project">Next: Tutorial: Executing the project</a>
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Executing-the-project">Next: Executing the project</a>
 </p>
