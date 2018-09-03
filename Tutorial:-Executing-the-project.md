@@ -79,5 +79,5 @@ This is what the Makefile I've put into *your_project* is doing:
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
 
 <p align="right">
-<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-TimeHandler">Next: Tutorial: TimeHandler</a>
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Using-TimeHandlers">Next: Using TimeHandlers</a>
 </p>
