@@ -1,0 +1,37 @@
+## Type
+
+Abstract class
+
+## Description
+
+An **AnimatedEntity** represents an entity that can be animated.
+This class inherit from **SpritedEntity** and, thus, has a sprite.
+
+## Include
+
+gs2d_engine/abstract/animated_entity.hpp
+
+## Members
+
+### Private
+
+| Member                 | Type            | Description                                                                                                                                                                                                                           |
+| ---------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| animation_x            | sf::Vector2i    | A vector containing the X position of the first and last frame of the animated sprite.                                                                                                                                                |
+| animation_y            | sf::Vector2i    | A vector containing the Y position of the first and last frame of the animated sprite.                                                                                                                                                |
+| animation_time_handler | gs::TimeHandler | A time handler to define the animation framerate. It is important to reset this time handler in the scene of this sprite, so it can be syncronized with the game's clock.                                                             |
+| animation_loop_state   | int             | The integer to iterate through the animation frames. It is initialized by zero (the first frame) and it is incremented when a frame is already set to the sprite. When it reaches the final sprite, it is reseted to zero once again. |
+
+## Methods
+
+### Public
+
+| Method                     | Parameters                                                                                                                                                                 | Special keywords | Return type  | Description                                                                                                                                                                                                                                                                                                                                                                                  |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| AnimatedEntity             | sf::Texture const &texture, sf::Vector2i sprite_idle_at_tex, sf::Vector2i sprite_dimensions, sf::Vector2i animation_x, sf::Vector2i animation_y, float animation_framerate | **None**         | Constructor  | Constructor. It takes the texture, the X and Y positions of the unnanimated, and the width and height of this sprite, followed up by the position of the first and the last frame of the animation, in the X axis, and the position of the first and last frame of the animation, in the Y axis, and then the framerate of the animation. The anchor of the sprite is the upper left corner. |
+| AnimatedEntity             | **None**                                                                                                                                                                   | **None**         | Constructor  | Empty constructor. This is important so the user of the animated sprite can choose to initialize it later (but it's important to not forget to do so).                                                                                                                                                                                                                                       |
+| get_animation_x            | **None**                                                                                                                                                                   | **None**         | sf::Vector2i | Getter for animation_x.                                                                                                                                                                                                                                                                                                                                                                      |
+| get_animation_y            | **None**                                                                                                                                                                   | **None**         | sf::Vector2i | Getter for animation_y.                                                                                                                                                                                                                                                                                                                                                                      |
+| get_animation_time_handler | **None**                                                                                                                                                                   | **None**         | TimeHandler& | Getter for the time handler of the animation.                                                                                                                                                                                                                                                                                                                                                |
+| apply_animation            | int row                                                                                                                                                                    | virtual          | void         | Applies the animation of the row. This means it will iterate through the first frame until the last frame, and go back to the first frame again in a loop.                                                                                                                                                                                                                                   |
+| animate                    | **None**                                                                                                                                                                   | virtual, = 0     | void         | Defines what will trigger the animation and which/how the animation will happen.                                                                                                                                                                                                                                                                                                             |
