@@ -46,5 +46,5 @@ Always go there if you don't know something about it.
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
 
 <p align="right">
-<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-The-first-step">Next: Tutorial: The first step</a>
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-The-first-step">Next: The first step</a>
 </p>
