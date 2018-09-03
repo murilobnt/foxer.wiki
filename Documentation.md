@@ -1,10 +1,10 @@
-C++ compiling
+**C++ compiling**
 
 - [Makefile](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Makefile)
 
 * * *
 
-C++ classes
+**C++ classes**
 
 - Abstract
   - [Scene](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Scene)
