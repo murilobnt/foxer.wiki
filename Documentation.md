@@ -7,6 +7,7 @@
 **C++ classes**
 
 - Abstract
+  - [AnimatedEntity](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-AnimatedEntity)
   - [Scene](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Scene)
 
 - Concrete
