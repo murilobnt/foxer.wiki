@@ -69,5 +69,5 @@ And that's what we'll be doing in the next tutorial.
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
 
 <p align="right">
-<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Coding-the-first-scene">Next: Tutorial: Coding the first scene</a>
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Coding-the-first-scene">Next: Coding the first scene</a>
 </p>
