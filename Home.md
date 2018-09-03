@@ -1,33 +1,32 @@
-<h1 align="center"> Welcome to the gs2d_engine wiki! </h1>
+<p align=center>
 
-<p align="center"> This is the wiki for the <b>GS2D Engine</b>. Have fun! ^-^ </p>
+<img src="https://github.com/murilobnt/gs2d_engine/blob/master/markdown/assets/wiki/gs2d_wiki.png" width=300/>
 
-# Gaining insight
+</p>
 
-#### [Insight: Starting point](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Starting-point)
-#### [Insight: Installing Google Test](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Installing-Google-Test)
-#### [Insight: Important concepts](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Important-concepts)
+<p align=center>
+Welcome to the GS2D Engine wiki! Have fun ^~^
+</p>
 
-# Hands-on tutorial
+* * *
 
-#### [Tutorial: The first step](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-The-first-step)
-#### [Tutorial: Coding the first scene](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Coding-the-first-scene)
-#### [Tutorial: Executing the project](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Executing-the-project)
-#### [Tutorial: TimeHandler](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-TimeHandler)
+**Gaining insight**
 
-# Documentation
+- [Starting point](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Starting-point)
+- [Installing Google Test](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Installing-Google-Test)
+- [Important concepts](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Important-concepts)
 
-## Makefile
+* * *
 
-#### [Documentation: Makefile](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Makefile)
+**Hands-on tutorial**
 
-## C++ Classes
+- [The first step](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-The-first-step)
+- [Coding the first scene](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Coding-the-first-scene)
+- [Executing the project](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Executing-the-project)
+- [Using TimeHandlers](https://github.com/murilobnt/gs2d_engine/wiki/Tutorial:-Using-TimeHandlers)
 
-### Abstract
+* * *
 
-#### [Documentation: Scene](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Scene)
+**Documentation**
 
-### Concrete
-
-#### [Documentation: Game](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-Game)
-#### [Documentation: TimeHandler](https://github.com/murilobnt/gs2d_engine/wiki/Documentation:-TimeHandler)
+- [Documentation](https://github.com/murilobnt/gs2d_engine/wiki/Documentation)
