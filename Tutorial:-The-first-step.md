@@ -49,12 +49,12 @@ So, now, let's create our main. At the root of the project, go to
 #include "gs2d_engine/core.hpp"
 
 int main(){
-   gs::Game game(800, 600, "MyApp");
-   //game.game_start();
+   gs::App app(800, 600, "MyApp");
+   //app.app_start();
 }
 ```
 
-Have you noticed the "game.game_start()" is commented? That's because there's
+Have you noticed the "app.app_start()" is commented? That's because there's
 something missing.
 
 ## The Game object: What is it missing?

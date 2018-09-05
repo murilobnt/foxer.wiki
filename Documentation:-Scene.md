@@ -25,7 +25,7 @@ gs2d_engine/abstract/scene.hpp
 
 | Member        | Type           | Description                                                                                                                                  |
 | ------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| scene_manager | SceneManager\* | The reference to the scene manager of the game. It is important for the coder can change the current scene for another one inside the scene. |
+| scene_proxy | SceneProxy\* | The reference to the scene proxy of the application. It is important for the coder can change the current scene for another one inside the scene. |
 
 ## Methods
 

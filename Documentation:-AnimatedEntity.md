@@ -9,7 +9,7 @@ This class inherit from **SpritedEntity** and, thus, has a sprite.
 
 ## Include
 
-gs2d_engine/abstract/animated_entity.hpp
+gs2d_engine/scene/components/graphic/animated_entity.hpp
 
 ## Members
 

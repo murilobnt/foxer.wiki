@@ -19,8 +19,8 @@ This is how your file gotta be.
 #include "my_scene.hpp"
 
 int main(){
-   gs::Game game(800, 600, "MyApp");
-   game.game_start(new MyScene());
+   gs::App app(800, 600, "MyApp");
+   app.app_start(new MyScene());
 }
 ```
 
