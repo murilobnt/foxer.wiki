@@ -10,7 +10,7 @@ be executed.
 
 ## Include
 
-gs2d_engine/abstract/scene.hpp
+gs2d_engine/scene/scene.hpp
 
 ## Members
 
