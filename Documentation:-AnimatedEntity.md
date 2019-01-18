@@ -19,7 +19,7 @@ gs2d_engine/scene/components/graphic/animated_entity.hpp
 | ---------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | animation_x            | sf::Vector2i    | A vector containing the X position of the first and last frame of the animated sprite.                                                                                                                                                |
 | animation_y            | sf::Vector2i    | A vector containing the Y position of the first and last frame of the animated sprite.                                                                                                                                                |
-| animation_time_handler | gs::TimeHandler | A time handler to define the animation framerate. It is important to reset this time handler in the scene of this sprite, so it can be syncronized with the game's clock.                                                             |
+| animation_time_handler | gs::TimeHandler | A time handler to define the animation framerate. It is important to reset this time handler in the scene of this sprite, so it can be syncronized with the app's clock.                                                             |
 | animation_loop_state   | int             | The integer to iterate through the animation frames. It is initialized by zero (the first frame) and it is incremented when a frame is already set to the sprite. When it reaches the final sprite, it is reseted to zero once again. |
 
 ## Methods

@@ -5,16 +5,16 @@ In this tutorial, we'll be starting your project.
 You might be expectating this already, so there are some things we need to
 know first.
 
-   * The Game object: What does it do?
-   * The Game object: What is it missing?
+   * The App object: What does it do?
+   * The App object: What is it missing?
 
-## The Game object: What does it do?
+## The App object: What does it do?
 
 If you've read the SFML tutorial, you might have run into something like:
 
 ```
 int main(){
-   // create the game window.
+   // create the app window.
    // create entities.
 
    while (window.isOpen()) {
@@ -34,10 +34,16 @@ int main(){
 ```
 
 And it works pretty well! I've, basically, done an university project with only
-this. But... can it be more simple, so I can focus on the game?
+this.
+But it will eventually reach a point where the project is too big and you'll
+have to lose some time in order to organize everything.
+
+People prefer to use a wardrobe instead of a single big drawer to keep their
+clothes organized. Shouldn't be different when building an game or an
+application, right?
 This' the thought what made me code this project.
 
-The game object is responsible for providing a structure to handle the game's
+The app object is responsible for providing a structure to handle the app's
  processing cycle. Framerate, which is something you might take some time to
   apply to your project, is a simple argument you pass through its constructor.
 
@@ -55,15 +61,15 @@ int main(){
 ```
 
 Have you noticed the "app.app_start()" is commented? That's because there's
-something missing.
+something missing there (an argument).
 
-## The Game object: What is it missing?
+## The App object: What is it missing?
 
-Since Game controls the game cycle, it can't be responsible for what the
-game itself (entities, event handling, entities drawing, etc.) does, so we need
+Since App controls the app cycle, it can't be responsible for what the
+app itself (entities, event handling, entities drawing, etc.) does, so we need
 something else to do those things. This something else is called **Scene**.
 
-That's what is missing to our main. We need a starting scene to our game.
+That's what is missing to our main. We need a starting scene to our app.
 And that's what we'll be doing in the next tutorial.
 
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
