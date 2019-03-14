@@ -16,7 +16,7 @@ Simple, huh? Depends, heh.
 You can click this section's name to download this project's ZIP. It will be
 the same as clicking the "Download ZIP" button as shown the screenshot :D.
 
-![Download ZIP](https://github.com/murilobnt/gs2d_engine/blob/master/markdown/assets/tutorial/start/ss1.png)
+![Download ZIP](https://github.com/murilobnt/gs2d_engine/blob/master/.github/assets/tutorial/start/ss1.png)
 
 ### GIT clone
 

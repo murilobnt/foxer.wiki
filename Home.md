@@ -1,6 +1,6 @@
 <p align=center>
 
-<img src="https://github.com/murilobnt/gs2d_engine/blob/master/markdown/assets/wiki/gs2d_wiki.png" width=300/>
+<img src="https://github.com/murilobnt/gs2d_engine/blob/master/.github/assets/wiki/gs2d_wiki.png" width=300/>
 
 </p>
 

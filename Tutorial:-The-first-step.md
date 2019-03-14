@@ -55,7 +55,7 @@ So, now, let's create our main. At the root of the project, go to
 #include "gs2d_engine/core.hpp"
 
 int main(){
-   gs::App app(800, 600, "MyApp");
+   gs::App app(200, 200, "Sample SFML");
    //app.app_start();
 }
 ```

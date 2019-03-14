@@ -19,7 +19,7 @@ This is how your file gotta be.
 #include "my_scene.hpp"
 
 int main(){
-   gs::App app(800, 600, "MyApp");
+   gs::App app(200, 200, "Sample SFML");
    app.app_start(new MyScene());
 }
 ```
@@ -38,7 +38,7 @@ make
 Some messages may show up, but if they start with "g++" or "ar", it's all fine.
 This is what it may look like.
 
-![Compiling the engine](https://github.com/murilobnt/gs2d_engine/blob/master/markdown/assets/tutorial/executing/ss1.png)
+![Compiling the engine](https://github.com/murilobnt/gs2d_engine/blob/master/.github/assets/tutorial/executing/ss1.png)
 
 All cool?
 
@@ -53,7 +53,7 @@ make
 
 This is how it may go like.
 
-![Compiling the project](https://github.com/murilobnt/gs2d_engine/blob/master/markdown/assets/tutorial/executing/ss2.png)
+![Compiling the project](https://github.com/murilobnt/gs2d_engine/blob/master/.github/assets/tutorial/executing/ss2.png)
 
 No errors? Neat! Now we just gotta execute it by:
 
@@ -63,9 +63,17 @@ No errors? Neat! Now we just gotta execute it by:
 
 This is the result.
 
-![Result](https://github.com/murilobnt/gs2d_engine/blob/master/markdown/assets/tutorial/executing/ss3.png)
+![Result](https://github.com/murilobnt/gs2d_engine/blob/master/.github/assets/tutorial/executing/ss3.png)
 
 ... Tada!
+
+## Code comparison
+
+You can compare both codes by opening the following gists:
+
+[Sample SFML app (Linux-based)](https://gist.github.com/santa4nt/a1d8aaf072a36658d960)
+
+[SFML sample implementation using the gs2d_engine](https://gist.github.com/murilobnt/6e519d91dab2d0f0cb2fc4dff59648aa)
 
 ## The magic of Makefile
 
