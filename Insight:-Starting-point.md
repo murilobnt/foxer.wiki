@@ -43,27 +43,19 @@ This project, as shown in the main readme, has three dependencies.
 
 -   [GCC](http://gcc.gnu.org).
 -   [SFML](https://www.sfml-dev.org).
--   [Google Test](https://github.com/google/googletest).
--   [LCOV](http://ltp.sourceforge.net/coverage/lcov.php)
 
 Through terminal, you can do the following to install GCC and SFML:
 
 ```
 sudo apt install g++
 sudo apt install libsfml-dev
-sudo apt install lcov
 ```
 
 Terminal usually makes life simple (especially for those without OP
-machines, hehe). Google Test will require some extra
-work to install, and that's what I'll be documenting next page. You
-can choose not to download Google Test, because you can still compile
-and use the library without it. But you won't be able to run the tests
-if so. And, if you don't install Google Test, there's not much point
-on installing lcov.
+machines, hehe).
 
 [Home](https://github.com/murilobnt/gs2d_engine/wiki)
 
 <p align="right">
-<a href="https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Installing-Google-Test">Next: Installing Google Test</a>
+<a href="https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Important-concepts">Next: Important concepts</a>
 </p>

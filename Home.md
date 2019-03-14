@@ -13,7 +13,6 @@ Welcome to the GS2D Engine wiki! Have fun ^~^
 **Gaining insight**
 
 - [Starting point](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Starting-point)
-- [Installing Google Test](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Installing-Google-Test)
 - [Important concepts](https://github.com/murilobnt/gs2d_engine/wiki/Insight:-Important-concepts)
 
 * * *

@@ -5,8 +5,19 @@ In this tutorial, we'll be starting your project.
 You might be expectating this already, so there are some things we need to
 know first.
 
+   * Let's erase what's inside of sample
    * The App object: What does it do?
    * The App object: What is it missing?
+
+## Let's erase what's inside of sample
+
+When you download this project, there must be a directory, called sample.
+The example is already coded in there, so, before we start, I'm going to ask
+you to remove the following files:
+
+   - *include/my_scene.hpp*
+   - *src/main.cpp*
+   - *src/my_scene.cpp*
 
 ## The App object: What does it do?
 
