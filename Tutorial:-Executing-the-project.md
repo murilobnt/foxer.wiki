@@ -15,7 +15,7 @@ Time to change it.
 This is how your file gotta be.
 
 ```
-#include "gs2d_engine/core.hpp"
+#include "gs2d/core.hpp"
 #include "my_scene.hpp"
 
 int main(){
